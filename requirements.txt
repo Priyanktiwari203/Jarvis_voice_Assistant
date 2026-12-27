@@ -1,0 +1,5 @@
+openai
+edge-tts
+pygame-ce
+sounddevice
+numpy
