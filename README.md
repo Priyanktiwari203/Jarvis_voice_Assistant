@@ -2,6 +2,10 @@
 
 A Python voice assistant for Windows that understands Hindi and English, replies aloud, and opens websites and apps. Built with AI assistance.
 
+## Demo
+
+https://github.com/user-attachments/assets/2f833210-f926-434b-afb9-857da953da7c
+
 ## Features
 - Voice or typed input
 - Speech to text with Whisper (`whisper-large-v3-turbo`)
